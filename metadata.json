@@ -1,0 +1,8 @@
+{
+  "name": "CAKE STORIES",
+  "description": "Made With Love. Baked For Your Moments. Freshly baked artisan cakes, handcrafted desserts, and custom creations made specially for your celebrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
